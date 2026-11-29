@@ -69,8 +69,6 @@ dialog{color:var(--ink);background:#f9fbfd;border:1px solid #cad8e4;border-radiu
 .perspective-node>span:not(.node-symbol){font-size:12px}.perspective-node>small{font-size:10px}
 .note-one{left:-7%;top:47%}.note-two{right:-8%;top:47%}
 .flow-line{stroke:#bdcfdf}
-.perspective-hub-ring{fill:none;stroke:#a9bfd2}
-.perspective-hub-face{fill:#f1f5f8;stroke:#bcd0df}
 .perspective:has(.node-threat.is-active) .link-threat,
 .perspective:has(.node-context.is-active) .link-context,
 .perspective:has(.node-action.is-active) .link-action{stroke:#527c9d;stroke-width:2}
