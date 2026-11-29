@@ -19,7 +19,7 @@ window.portfolioContent = {
           ]
         },
         {
-          "title": "KLASS: AI 에이전트 안전성 평가 연구",
+          "title": "KLASS: AI 에이전트 안전성 평가 체계 구축 연구",
           "items": [
             "위험행위 중심 공격 시나리오 분류체계와 평가 데이터셋 구축",
             "체크리스트 및 가이드라인 작성",
@@ -191,7 +191,7 @@ window.portfolioContent = {
     {
       "id": "klass",
       "name": "KLASS",
-      "title": "AI 에이전트 안전성 평가 연구",
+      "title": "AI 에이전트 안전성 평가 체계 구축 연구",
       "subtitle": "AI의 답변 너머, 실제 위험행위를 평가하다.",
       "date": "2026.08 – 2026.12",
       "team": "KLASSMate · 4명",
@@ -213,7 +213,7 @@ window.portfolioContent = {
       "outcome": [
         "2026 정보보호 정책제안 공모전 우수상: 한국어 업무 환경을 반영한 중소기업 AI 에이전트 보안 점검 지원 제도",
         "독자 AI 파운데이션 모델 개발사와 협업",
-        "평가 기관을 통한 분류체계의 적절성 검토",
+        "AI 안전성 평가 기관의 검토를 통해 KLASS 분류체계의 타당성 확인",
         "금융보안원 AI레드팀 및 AI안전평가팀 인터뷰"
       ],
       "learning": "답변뿐 아니라 도구 호출과 실행 결과를 함께 살피며, 공격 성공 여부와 실제 발생한 위험행위를 구분하는 평가 관점을 쌓았습니다.",
@@ -222,7 +222,7 @@ window.portfolioContent = {
       "visualFooter": "KOREAN ATTACK SCENARIOS",
       "github": "https://github.com/jhk0317/KLASS",
       "detail": {
-        "title": "KLASS: AI 에이전트 안전성 평가 연구",
+        "title": "KLASS: AI 에이전트 안전성 평가 체계 구축 연구",
         "blocks": [
           {
             "type": "gallery",
@@ -271,7 +271,7 @@ window.portfolioContent = {
               "2026년 한국정보보호학회 동계학술대회 (CISC-W'26) 논문 게재",
               "⌈위험행위 중심의 한국어 AI 에이전트 보안성 평가 벤치마크 설계⌋",
               "SKT, LG AI연구원과의 협업",
-              "AISI(인공지능안전보안연구소)의 검토를 통해 분류체계의 적절성 확인"
+              "AI 안전성 평가 기관의 검토를 통해 KLASS 분류체계의 타당성을 확인했습니다."
             ]
           },
           {
