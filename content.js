@@ -19,7 +19,7 @@ window.portfolioContent = {
           ]
         },
         {
-          "title": "한국어 AI 모델 보안평가 체계 구축 연구",
+          "title": "KLASS: 한국어 AI 에이전트 안전성 평가 연구",
           "items": [
             "위험행위 중심 공격 시나리오 분류체계와 평가 데이터셋 구축",
             "체크리스트 및 가이드라인 작성",
@@ -191,18 +191,19 @@ window.portfolioContent = {
     {
       "id": "klass",
       "name": "KLASS",
-      "title": "한국어 AI 모델 보안평가 체계 구축",
+      "title": "한국어 AI 에이전트 안전성 평가 연구",
       "subtitle": "AI의 답변 너머, 실제 위험행위를 평가하다.",
       "date": "2026.08 – 2026.12",
       "team": "KLASSMate · 4명",
       "tags": [
+        "AI Safety",
         "AI Security",
-        "Compliance"
+        "Security Policy"
       ],
       "image": "assets/projects/klass-01.png",
-      "imageAlt": "한국어 AI 모델 보안평가 체계 구축 실제 프로젝트 화면",
+      "imageAlt": "KLASS 한국어 AI 에이전트 안전성 평가 프로젝트 소개",
       "notion": "https://zenn2.notion.site/AI-3ed0c034abaa8072be4ccb37ea162f7b",
-      "description": "한국어 기업 업무 환경의 AI 에이전트 위험을 평가하기 위한 분류체계, 데이터셋, 점검 기준을 설계합니다.",
+      "description": "한국어 업무 환경에서 AI 에이전트의 답변과 실제 도구 실행 결과를 함께 살펴 보안 위험을 평가하는 벤치마크를 설계했습니다. 이 연구를 바탕으로 중소기업 지원 정책을 제안해 정보보호 정책제안 공모전 우수상을 받았습니다.",
       "goal": "한국어 기업 업무 환경에서 AI 에이전트의 위험을 평가할 수 있는 벤치마크 개발.",
       "role": [
         "위험행위 중심 공격 시나리오 분류체계 구축",
@@ -210,17 +211,18 @@ window.portfolioContent = {
         "평가 체계에 맞춘 보안 점검 체크리스트 설계"
       ],
       "outcome": [
+        "2026 정보보호 정책제안 공모전 우수상: 한국어 업무 환경을 반영한 중소기업 AI 에이전트 보안 점검 지원 제도",
         "독자 AI 파운데이션 모델 개발사와 협업",
         "평가 기관을 통한 분류체계의 적절성 검토",
         "금융보안원 AI레드팀 및 AI안전평가팀 인터뷰"
       ],
       "learning": "답변뿐 아니라 도구 호출과 실행 결과를 함께 살피며, 공격 성공 여부와 실제 발생한 위험행위를 구분하는 평가 관점을 쌓았습니다.",
       "feature": "ai",
-      "visualLabel": "RESEARCH & EVALUATION",
+      "visualLabel": "AI SAFETY EVALUATION",
       "visualFooter": "KOREAN AI SECURITY",
       "github": "https://github.com/jhk0317/KLASS",
       "detail": {
-        "title": "한국어 AI 모델 보안평가 체계 구축",
+        "title": "KLASS: 한국어 AI 에이전트 안전성 평가 연구",
         "blocks": [
           {
             "type": "gallery",
@@ -230,8 +232,8 @@ window.portfolioContent = {
                 "width": 1337,
                 "height": 582,
                 "sourceUrl": "https://zenn2.notion.site/image/attachment%3A071e3182-3598-4d0a-bcce-859ab1e7b969%3Aimage.png?table=block&id=40c0c034-abaa-8034-bb2e-c86d1a6431e7&spaceId=3fc839dc-1eb7-44e5-a6f8-745d65c93c31&width=1410&userId=&cache=v2&imgBuildSrc=requestProxiedImageUrl",
-                "alt": "한국어 AI 모델 보안평가 체계 구축 프로젝트 화면",
-                "caption": "한국어 AI 모델 보안평가 체계 구축 프로젝트 화면"
+                "alt": "KLASS 한국어 AI 에이전트 안전성 평가 프로젝트 소개",
+                "caption": "KLASS 프로젝트 소개"
               }
             ]
           },
@@ -242,7 +244,7 @@ window.portfolioContent = {
           {
             "type": "list",
             "items": [
-              "한국어 AI 모델을 기업 업무에 적용할 때 발생할 수 있는 위험을 평가하기 위해 보안평가 체계를 구축하는 프로젝트",
+              "한국어 기업 업무 환경에서 AI 에이전트가 일으킬 수 있는 보안 위험을 평가하는 벤치마크를 설계했습니다. 답변과 함께 도구 호출 및 실행 결과를 살펴 실제로 위험행위가 발생했는지 확인합니다.",
               "시나리오 분류체계, 데이터셋, 체크리스트 및 가이드라인을 연결해 평가에 활용할 수 있는 기준과 자료를 마련하는 것을 목표로 합니다."
             ]
           },
@@ -265,7 +267,7 @@ window.portfolioContent = {
           {
             "type": "list",
             "items": [
-              "2026 정보보호 정책제안 공모전 서류 합격",
+              "2026 정보보호 정책제안 공모전 우수상 — 한국어 업무 환경을 반영한 중소기업 AI 에이전트 보안 점검 지원 제도",
               "2026년 한국정보보호학회 동계학술대회 (CISC-W'26) 논문 게재",
               "⌈위험행위 중심의 한국어 AI 에이전트 보안성 평가 벤치마크 설계⌋",
               "SKT, LG AI연구원과의 협업",
