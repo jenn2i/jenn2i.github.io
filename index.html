@@ -11,7 +11,7 @@
   <meta property="og:url" content="https://jenn2i.github.io/">
   <title>박정은</title>
   <link rel="icon" href="assets/favicon.svg?v=20261129-2" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css?v=20261129-4">
+  <link rel="stylesheet" href="styles.css?v=20261129-5">
   <script src="content.js?v=20261129-6" defer></script>
   <script src="script.js?v=20261124-4" defer></script>
 </head>
@@ -70,8 +70,15 @@
             </div>
             <div class="perspective" aria-hidden="true">
               <div class="perspective-orbit orbit-outer"></div><div class="perspective-orbit orbit-inner"></div>
-              <svg class="perspective-lines" viewBox="0 0 500 500"><path class="flow-line" d="M250 80 L395 380 L105 380 Z"/><path class="cross-line" d="M250 130 L250 175 M370 337 L305 275 M130 337 L195 275"/></svg>
-              <div class="perspective-center"><span>SECURITY</span><span class="center-foot">CONTEXT INTO ACTION</span></div>
+              <svg class="perspective-lines" viewBox="0 0 500 500" focusable="false">
+                <path class="flow-line" d="M250 80 L395 380 L105 380 Z"/>
+                <path class="cross-line link-threat" d="M250 80 V250"/>
+                <path class="cross-line link-context" d="M395 380 L250 250"/>
+                <path class="cross-line link-action" d="M105 380 L250 250"/>
+                <circle class="perspective-hub-ring" cx="250" cy="250" r="61"/>
+                <circle class="perspective-hub-face" cx="250" cy="250" r="54"/>
+              </svg>
+              <div class="perspective-center"><span>SECURITY</span><span class="center-foot">FROM ANALYSIS<br>TO ACTION</span></div>
               <div class="perspective-node node-threat is-active"><span class="node-symbol">◎</span><span>Threat</span><small>위협 분석</small></div>
               <div class="perspective-node node-context"><span class="node-symbol">◇</span><span>Assessment</span><small>취약점 진단</small></div>
               <div class="perspective-node node-action"><span class="node-symbol">⌘</span><span>Action</span><small>개선안 구체화</small></div>
