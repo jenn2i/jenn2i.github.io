@@ -19,7 +19,7 @@ window.portfolioContent = {
           ]
         },
         {
-          "title": "KLASS: 한국어 AI 에이전트 안전성 평가 연구",
+          "title": "KLASS: AI 에이전트 안전성 평가 연구",
           "items": [
             "위험행위 중심 공격 시나리오 분류체계와 평가 데이터셋 구축",
             "체크리스트 및 가이드라인 작성",
@@ -191,7 +191,7 @@ window.portfolioContent = {
     {
       "id": "klass",
       "name": "KLASS",
-      "title": "한국어 AI 에이전트 안전성 평가 연구",
+      "title": "AI 에이전트 안전성 평가 연구",
       "subtitle": "AI의 답변 너머, 실제 위험행위를 평가하다.",
       "date": "2026.08 – 2026.12",
       "team": "KLASSMate · 4명",
@@ -201,10 +201,10 @@ window.portfolioContent = {
         "Security Policy"
       ],
       "image": "assets/projects/klass-01.png",
-      "imageAlt": "KLASS 한국어 AI 에이전트 안전성 평가 프로젝트 소개",
+      "imageAlt": "KLASS AI 에이전트 안전성 평가 프로젝트 소개",
       "notion": "https://zenn2.notion.site/AI-3ed0c034abaa8072be4ccb37ea162f7b",
-      "description": "한국어 업무 환경에서 AI 에이전트의 답변과 실제 도구 실행 결과를 함께 살펴 보안 위험을 평가하는 벤치마크를 설계했습니다. 이 연구를 바탕으로 중소기업 지원 정책을 제안해 정보보호 정책제안 공모전 우수상을 받았습니다.",
-      "goal": "한국어 기업 업무 환경에서 AI 에이전트의 위험을 평가할 수 있는 벤치마크 개발.",
+      "description": "평가 대상 LLM을 바꿔도 같은 기준으로 AI 에이전트의 답변과 도구 실행 결과를 평가하는 벤치마크입니다. 한국어 특화 공격 기법을 반영했고, 이 연구를 바탕으로 제안한 중소기업 지원 정책으로 정보보호 정책제안 공모전 우수상을 받았습니다.",
+      "goal": "평가 대상 LLM을 교체해도 같은 기준으로 AI 에이전트의 보안 위험을 평가할 수 있는 벤치마크 개발.",
       "role": [
         "위험행위 중심 공격 시나리오 분류체계 구축",
         "한국어 특화 공격 시나리오 및 평가 데이터셋 구축",
@@ -219,10 +219,10 @@ window.portfolioContent = {
       "learning": "답변뿐 아니라 도구 호출과 실행 결과를 함께 살피며, 공격 성공 여부와 실제 발생한 위험행위를 구분하는 평가 관점을 쌓았습니다.",
       "feature": "ai",
       "visualLabel": "AI SAFETY EVALUATION",
-      "visualFooter": "KOREAN AI SECURITY",
+      "visualFooter": "KOREAN ATTACK SCENARIOS",
       "github": "https://github.com/jhk0317/KLASS",
       "detail": {
-        "title": "KLASS: 한국어 AI 에이전트 안전성 평가 연구",
+        "title": "KLASS: AI 에이전트 안전성 평가 연구",
         "blocks": [
           {
             "type": "gallery",
@@ -232,7 +232,7 @@ window.portfolioContent = {
                 "width": 1337,
                 "height": 582,
                 "sourceUrl": "https://zenn2.notion.site/image/attachment%3A071e3182-3598-4d0a-bcce-859ab1e7b969%3Aimage.png?table=block&id=40c0c034-abaa-8034-bb2e-c86d1a6431e7&spaceId=3fc839dc-1eb7-44e5-a6f8-745d65c93c31&width=1410&userId=&cache=v2&imgBuildSrc=requestProxiedImageUrl",
-                "alt": "KLASS 한국어 AI 에이전트 안전성 평가 프로젝트 소개",
+                "alt": "KLASS AI 에이전트 안전성 평가 프로젝트 소개",
                 "caption": "KLASS 프로젝트 소개"
               }
             ]
@@ -244,8 +244,8 @@ window.portfolioContent = {
           {
             "type": "list",
             "items": [
-              "한국어 기업 업무 환경에서 AI 에이전트가 일으킬 수 있는 보안 위험을 평가하는 벤치마크를 설계했습니다. 답변과 함께 도구 호출 및 실행 결과를 살펴 실제로 위험행위가 발생했는지 확인합니다.",
-              "시나리오 분류체계, 데이터셋, 체크리스트 및 가이드라인을 연결해 평가에 활용할 수 있는 기준과 자료를 마련하는 것을 목표로 합니다."
+              "평가 대상 LLM을 교체해도 동일한 기준으로 AI 에이전트의 보안 위험을 평가할 수 있도록 벤치마크를 설계했습니다. 답변과 함께 도구 호출 및 실행 결과를 살펴 실제로 위험행위가 발생했는지 확인합니다.",
+              "한국어 업무 환경을 반영한 공격 기법과 평가 데이터셋을 구성했습니다. 시나리오 분류체계를 체크리스트 및 가이드라인과 연결해 평가에 활용할 수 있는 기준을 마련하는 것이 목표입니다."
             ]
           },
           {
